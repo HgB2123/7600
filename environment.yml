@@ -1,0 +1,45 @@
+name: env-7600
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  # --- 核心依赖 (Core Dependencies) ---
+  - python=3.12
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1 # 明确指定CUDA大版本以确保GPU支持
+  - pip
+
+  # --- 常用科学计算包 (Common Scientific Libraries) ---
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - h5py
+  - pyyaml
+
+  # --- Hugging Face 生态系统 (Hugging Face Ecosystem) ---
+  - pip:
+    - transformers
+    - datasets
+    - accelerate
+    - peft
+    - bitsandbytes
+    - safetensors
+    - tokenizers
+    - trl
+
+  # --- 其他重要工具 (Other Important Tools) ---
+    - pillow
+    - tqdm
+    - requests
+    - einops
+    - packaging
+    - jinja2
+    - joblib # scikit-learn的依赖
+    - beautifulsoup4
+    - braindecode

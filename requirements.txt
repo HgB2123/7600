@@ -1,0 +1,21 @@
+# 核心库
+numpy
+scipy
+scikit-learn
+pandas # 如果您用到了pandas
+matplotlib # 如果您用到了matplotlib
+
+# 深度学习框架
+torch
+torchvision
+torchaudio
+
+# EEG与模型库
+braindecode==0.8.1 # 精确指定版本
+pywavelets # 如果您用了小波变换
+einops
+
+# 自动化调参
+optuna==3.6.1 # 精确指定版本
+optuna-integration==3.6.0 # 精确指定版本
+tqdm
